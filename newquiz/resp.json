@@ -1,0 +1,137 @@
+{
+  "questions": [
+    {
+      "id": "seed_1",
+      "text": "What does HTML stand for?",
+      "opts": {
+        "A": "HyperText Markup Language",
+        "B": "HighText Machine Language",
+        "C": "HyperText and links Markup Language",
+        "D": "None of the above"
+      },
+      "correct": "A",
+      "cat": "Web Dev",
+      "diff": "Easy"
+    },
+    {
+      "id": "seed_2",
+      "text": "Which HTML tag creates a hyperlink?",
+      "opts": {
+        "A": "<link>",
+        "B": "<a>",
+        "C": "<href>",
+        "D": "<url>"
+      },
+      "correct": "B",
+      "cat": "Web Dev",
+      "diff": "Easy"
+    },
+    {
+      "id": "seed_3",
+      "text": "What does typeof null return in JavaScript?",
+      "opts": {
+        "A": "null",
+        "B": "undefined",
+        "C": "object",
+        "D": "string"
+      },
+      "correct": "C",
+      "cat": "JavaScript",
+      "diff": "Medium"
+    },
+    {
+      "id": "seed_4",
+      "text": "Which sorting algorithm has O(n log n) average time?",
+      "opts": {
+        "A": "Bubble Sort",
+        "B": "Selection Sort",
+        "C": "Merge Sort",
+        "D": "Insertion Sort"
+      },
+      "correct": "C",
+      "cat": "Algorithms",
+      "diff": "Medium"
+    },
+    {
+      "id": "seed_5",
+      "text": "What does CSS stand for?",
+      "opts": {
+        "A": "Colorful Style Sheets",
+        "B": "Computer Style Sheets",
+        "C": "Cascading Style Sheets",
+        "D": "Creative Style System"
+      },
+      "correct": "C",
+      "cat": "Web Dev",
+      "diff": "Easy"
+    },
+    {
+      "id": "seed_6",
+      "text": "Which data structure uses the LIFO principle?",
+      "opts": {
+        "A": "Queue",
+        "B": "Stack",
+        "C": "Tree",
+        "D": "Graph"
+      },
+      "correct": "B",
+      "cat": "Data Structures",
+      "diff": "Easy"
+    },
+    {
+      "id": "seed_7",
+      "text": "What is the Big-O of binary search?",
+      "opts": {
+        "A": "O(n)",
+        "B": "O(n²)",
+        "C": "O(log n)",
+        "D": "O(1)"
+      },
+      "correct": "C",
+      "cat": "Algorithms",
+      "diff": "Hard"
+    },
+    {
+      "id": "seed_8",
+      "text": "Which keyword declares a constant in JavaScript?",
+      "opts": {
+        "A": "var",
+        "B": "let",
+        "C": "constant",
+        "D": "const"
+      },
+      "correct": "D",
+      "cat": "JavaScript",
+      "diff": "Easy"
+    },
+    {
+      "id": "seed_9",
+      "text": "What is the default display value of a div?",
+      "opts": {
+        "A": "inline",
+        "B": "block",
+        "C": "flex",
+        "D": "inline-block"
+      },
+      "correct": "B",
+      "cat": "Web Dev",
+      "diff": "Easy"
+    },
+    {
+      "id": "seed_10",
+      "text": "Which HTTP method is used to send data to a server?",
+      "opts": {
+        "A": "GET",
+        "B": "DELETE",
+        "C": "POST",
+        "D": "HEAD"
+      },
+      "correct": "C",
+      "cat": "Web Dev",
+      "diff": "Medium"
+    }
+  ],
+  "publishedQuizzes": [],
+  "allAttempts": [],
+  "streaks": {}
+}
